@@ -22,7 +22,7 @@ of the weights of its edges.
 We have seen that performing a DFS or BFS on the graph will produce a spanning tree, but neither of those algorithms takes edge weights into account.
 There is a simple, greedy algorithm that will solve this problem
 
-
+![](https://i1.wp.com/agostini.tech/wp-content/uploads/2018/07/EdgeWeightedDigraph.png?w=741&ssl=1)
 
 Dijkstra's SSAD Algorithm*
 
